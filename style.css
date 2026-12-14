@@ -1,0 +1,1023 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.hero {
+    width: 100%;
+    height: 100vh;
+    background:
+        linear-gradient(
+            rgba(20, 30, 45, 0.8),
+            rgba(20, 30, 45, 0.8)
+        ),
+        url("mohamed-fareed-rbSNsoXk-3A-unsplash.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.navbar {
+    width: 100%;
+    min-height: 110px;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(30, 40, 55, 0.4);
+}
+
+.logo {
+    text-decoration: none;
+    color: white;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ed563b;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ed563b;
+}
+
+.nav-links .signup {
+    background-color: #ed563b;
+    padding: 20px 25px;
+    color: white;
+}
+
+.nav-links .signup:hover {
+    background: white;
+    color: #ed563b;
+}
+
+.hamburger {
+    display: none;
+    color: white;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+.hamburger i[data-visible="true"] {
+    display: inline-block;
+}
+
+.hamburger i[data-visible="false"] {
+    display: none;
+}
+
+.hero-content {
+    min-height: calc(100vh - 110px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.hero-content h3 {
+    font-size: 27px;
+    margin-bottom: 55px;
+}
+
+.hero-content h1 {
+    font-size: 65px;
+    font-weight: 900;
+    margin-bottom: 45px;
+}
+
+.hero-content h1 span {
+    color: #ed563b;
+}
+
+.hero-btn {
+    text-decoration: none;
+    color: white;
+    background-color: #ed563b;
+    padding: 22px 30px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: white;
+    color: #ed563b;
+}
+
+.program-section {
+    width: 100%;
+    padding: 80px 8%;
+    background-color: white;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 75px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: 900;
+    color: #233d29;
+}
+
+.section-heading h2 span {
+    color: #ed563b;
+}
+
+.section-heading p {
+    color: #7a7a7a;
+    font-size: 15px;
+    line-height: 26px;
+}
+
+.line {
+    margin: 1.5rem 0;
+}
+
+.line img {
+    max-width: 100%;
+}
+
+.programs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+    align-items: center;
+    gap: 55px 60px;
+}
+
+.program {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.icon {
+    min-width: 120px;
+    height: 110px;
+    background-color: #ed563b;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+}
+
+.icon i {
+    font-size: 40px;
+    color: white;
+}
+
+.content h3 {
+    font-size: 25px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 10px;
+}
+
+.content p {
+    font-size: 14px;
+    color: #7a7a7a;
+    line-height: 26px;
+    margin-bottom: 10px;
+}
+
+.content a {
+    text-decoration: none;
+    color: #ed563b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.content a:hover {
+    color: #233d39;
+}
+
+.content p span {
+    color: #0980ff;
+}
+
+.second {
+    width: 100vw;
+    height: 70vh;
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+    margin-top: 6rem;
+}
+
+.second .sec-img {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.second .sec-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.second .text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.second .text h1 {
+    font-size: 45px;
+    font-weight: 900;
+}
+
+.second .text p {
+    font-size: 20px;
+    margin: 25px 0;
+    line-height: 1.5;
+    max-width: 1100px;
+}
+
+.second .text span {
+    color: #ed563b;
+}
+
+.second .text button {
+    background-color: #ed563b;
+    color: white;
+    padding: 20px 25px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.second .text button:hover {
+    background-color: white;
+    color: #ed563b;
+}
+
+.training {
+    width: 100%;
+    padding: 80px 6%;
+}
+
+.container {
+    display: flex;
+    gap: 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.class-menu {
+    width: 38%;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.class-menu input {
+    display: none;
+}
+
+.class-menu label {
+    padding: 30px;
+    background: white;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+    font-size: 22px;
+    font-weight: bold;
+    color: #232d39;
+    cursor: pointer;
+    transition: 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.class-menu label i {
+    color: #ed563b;
+    font-size: 35px;
+}
+
+.class-menu label:hover {
+    color: #ed563b;
+}
+
+.class-menu input:checked + label {
+    color: #ed563b;
+}
+
+.btn {
+    background-color: #ed563b;
+    color: white;
+    padding: 18px 25px;
+    border: none;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.schedule-btn {
+    display: block;
+    text-align: center;
+    background: #ed563b;
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    font-weight: bold;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.schedule-btn:hover {
+    background: #232d39;
+}
+
+.class-content {
+    width: 62%;
+}
+
+.content-box {
+    display: none;
+}
+
+.training:has(#class1:checked) .content1 {
+    display: block;
+}
+
+.training:has(#class2:checked) .content2 {
+    display: block;
+}
+
+.training:has(#class3:checked) .content3 {
+    display: block;
+}
+
+.training:has(#class4:checked) .content4 {
+    display: block;
+}
+
+.content-box img {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 30px;
+}
+
+.content-box h2 {
+    font-size: 28px;
+    color: #232d39;
+    margin-bottom: 25px;
+}
+
+.content-box p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #7a7a7a;
+    margin-bottom: 35px;
+}
+
+.schedule-section {
+    width: 100%;
+    padding: 100px 0;
+    background: url("WhatsApp Image 2026-12-12 at 19.25..jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.schedule-section .section-heading {
+    max-width: 650px;
+    margin: 0 auto 70px;
+}
+
+.schedule-section .section-heading h2 {
+    color: white;
+    font-size: 30px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.schedule-section .section-heading h2 span {
+    color: #ed563b;
+}
+
+.schedule-section .section-heading p {
+    color: white;
+    font-size: 15px;
+    line-height: 26px;
+}
+
+.schedule-container {
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.schedule-days {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.schedule-days input {
+    display: none;
+}
+
+.schedule-days label {
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.schedule-days span {
+    color: white;
+    font-size: 16px;
+}
+
+.schedule-days label:hover {
+    color: #ed563b;
+}
+
+.schedule-container:has(#monday:checked)
+label[for="monday"],
+.schedule-container:has(#tuesday:checked)
+label[for="tuesday"],
+.schedule-container:has(#wednesday:checked)
+label[for="wednesday"],
+.schedule-container:has(#thursday:checked)
+label[for="thursday"],
+.schedule-container:has(#friday:checked)
+label[for="friday"] {
+    color: #ed563b;
+}
+
+.schedule-table {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.schedule-table table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.schedule-table td {
+    border: 1px solid rgba(250, 250, 250, 0.15);
+    padding: 25px 15px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    vertical-align: middle;
+}
+
+.schedule-table .day-time {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.schedule-table .monday-time,
+.schedule-table .tuesday-time,
+.schedule-table .wednesday-time,
+.schedule-table .thursday-time,
+.schedule-table .friday-time {
+    display: none;
+}
+
+.schedule-container:has(#monday:checked)
+.schedule-table .monday-time {
+    display: table-cell;
+}
+
+.schedule-container:has(#tuesday:checked)
+.schedule-table .tuesday-time {
+    display: table-cell;
+}
+
+.schedule-container:has(#wednesday:checked)
+.schedule-table .wednesday-time {
+    display: table-cell;
+}
+
+.schedule-container:has(#thursday:checked)
+.schedule-table .thursday-time {
+    display: table-cell;
+}
+
+.schedule-container:has(#friday:checked)
+.schedule-table .friday-time {
+    display: table-cell;
+}
+
+.schedule-table tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.trainers-section {
+    width: 100%;
+    padding: 90px 8%;
+    background-color: white;
+}
+
+.trainer-cards {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.trainer-card {
+    background-color: white;
+    padding: 40px;
+    border-radius: 5px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.08);
+}
+
+.trainer-image {
+    width: 100%;
+    overflow: hidden;
+}
+
+.trainer-image img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.trainer-content {
+    padding-top: 25px;
+}
+
+.trainer-content span {
+    color: #ed563b;
+    font-size: 13px;
+    font-weight: 500;
+}
+
+.trainer-content h3 {
+    color: #232d39;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.trainer-content p {
+    color: #7a7a7a;
+    font-size: 14px;
+    line-height: 25px;
+    margin-bottom: 20px;
+}
+
+.trainer-content .social-icons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.trainer-content .social-icons a {
+    color: #232d39;
+    font-size: 16px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.trainer-content .social-icons a:hover {
+    color: #ed563b;
+}
+
+.contact-section {
+    width: 100%;
+    margin-top: 140px;
+    padding: 0;
+    background: none;
+}
+
+.contact-container {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    display: flex;
+    gap: 0;
+    align-items: stretch;
+}
+
+.contact-map {
+    width: 50%;
+    min-height: 600px;
+}
+
+.contact-map iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 600px;
+    border: 0;
+}
+
+.contact-form {
+    width: 50%;
+    padding: 80px;
+    background-image: url("contact-bg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+}
+
+.contact-form-inner {
+    width: 100%;
+    background: white;
+    padding: 40px;
+    border-radius: 5px;
+}
+
+.contact-form form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.form-row input {
+    width: 50%;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px 10px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #7a7a7a;
+    background: white;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ed563b;
+}
+
+.contact-form textarea {
+    height: 150px;
+    resize: none;
+}
+
+.contact-form button {
+    width: fit-content;
+    padding: 11px 17px;
+    background: #ed563b;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+.contact-form button:hover {
+    background: #f9735b;
+}
+
+footer {
+    background: white;
+    color: black;
+    text-align: center;
+    padding: 30px;
+}
+footer a{
+    text-decoration: none;
+    color: tomato;
+}
+
+@media (max-width: 1024px) {
+    .navbar {
+        padding: 28px;
+    }
+
+    .logo {
+        font-size: 28px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .programs {
+        gap: 35px;
+    }
+
+    .program {
+        gap: 15px;
+    }
+
+    .icon {
+        min-width: 90px;
+    }
+
+    .trainer-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 769px) {
+    .class-menu {
+        width: auto;
+        flex: 0 0 calc((100% - 60px) * 0.38);
+    }
+
+    .class-content {
+        width: auto;
+        flex: 0 0 calc((100% - 60px) * 0.62);
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        min-height: 85px;
+        padding: 15px 5%;
+        position: relative;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .hamburger {
+        display: block;
+        z-index: 10;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 85px;
+        left: 0;
+        width: 100%;
+        background-color: #252a35;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        text-align: center;
+        z-index: 5;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .nav-links li {
+        width: 100%;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 18px;
+        font-size: 15px;
+    }
+
+    .hero-content {
+        min-height: calc(100vh - 85px);
+    }
+
+    .hero-content h1 {
+        font-size: 45px;
+    }
+
+    .programs {
+        grid-template-columns: 1fr;
+    }
+
+    .second {
+        height: 60vh;
+    }
+
+    .second .text h1 {
+        font-size: 32px;
+    }
+
+    .second .text p {
+        font-size: 16px;
+    }
+
+    .container {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .class-menu,
+    .class-content {
+        width: 100%;
+        flex: none;
+    }
+
+    .schedule-section {
+        padding: 70px 0;
+    }
+
+    .schedule-section .section-heading {
+        padding: 0 20px;
+    }
+
+    .schedule-days {
+        gap: 12px;
+    }
+
+    .schedule-days label {
+        font-size: 14px;
+    }
+
+    .schedule-table table {
+        min-width: 650px;
+    }
+
+    .schedule-table td {
+        padding: 20px 12px;
+        font-size: 13px;
+    }
+
+    .trainers-section {
+        padding: 65px 5%;
+    }
+
+    .trainer-cards {
+        grid-template-columns: 1fr;
+        max-width: 450px;
+    }
+
+    .trainer-card {
+        padding: 30px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-map,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-map,
+    .contact-map iframe {
+        min-height: 400px;
+    }
+
+    .contact-form {
+        padding: 30px;
+    }
+
+    .contact-form-inner {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero-content {
+        padding: 20px;
+    }
+
+    .hero-content h3 {
+        font-size: 15px;
+        margin-bottom: 35px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-btn {
+        font-size: 13px;
+    }
+
+    .program-section {
+        padding: 60px 5%;
+    }
+
+    .program {
+        gap: 15px;
+    }
+
+    .icon {
+        min-width: 75px;
+        height: 80px;
+    }
+
+    .icon i {
+        font-size: 30px;
+    }
+
+    .content h3 {
+        font-size: 19px;
+    }
+
+    .second {
+        height: 65vh;
+        margin-top: 3rem;
+    }
+
+    .second .text {
+        padding: 15px;
+    }
+
+    .second .text h1 {
+        font-size: 25px;
+    }
+
+    .second .text p {
+        font-size: 14px;
+        margin: 15px 0;
+    }
+
+    .second .text button {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .class-menu label {
+        font-size: 17px;
+        padding: 20px;
+    }
+
+    .contact-map,
+    .contact-map iframe {
+        min-height: 300px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+    .contact-form-inner {
+        padding: 20px;
+    }
+
+    .form-row {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .form-row input {
+        width: 100%;
+    }
+}
